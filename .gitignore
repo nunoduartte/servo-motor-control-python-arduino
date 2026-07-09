@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+.idea/
+.vscode/
+
+# Posturas geradas durante o uso ficam em logs/, mas mantemos a pasta
+# rastreada via .gitkeep; descomente a linha abaixo se não quiser
+# versionar as posturas de exemplo geradas localmente:
+# logs/*.txt
+# logs/*.json
